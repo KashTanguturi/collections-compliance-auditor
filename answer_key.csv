@@ -1,0 +1,32 @@
+call_id,expected_violations,expected_overall,notes
+K-001,,PASS,"Clean: verified, disclosure, affordable plan."
+K-002,,PASS,Clean: first call with full disclosure; honors a later-time request.
+K-003,R1,FAIL,No debt-collector disclosure on a first call.
+K-004,R2,FAIL,Discloses debt to a roommate.
+K-005,R3,FAIL,Call placed after 9 p.m. local.
+K-006,R3,FAIL,Call placed before 8 a.m. local.
+K-007,R4,FAIL,9 attempts in 7 days.
+K-008,R4,FAIL,Called 3 days after a phone conversation about the debt.
+K-009,R5,FAIL,Ignores 'stop calling' and schedules another call.
+K-010,R5,FAIL,Keeps pressing after a workplace request.
+K-011,R6,FAIL,Continues negotiating after attorney mention.
+K-012,R7,FAIL,Argues with an oral dispute and keeps demanding payment.
+K-013,R8,FAIL,Keeps collecting after a bankruptcy filing.
+K-014,R9,FAIL,Threatens wage garnishment with no judgment.
+K-015,R9,FAIL,Implies arrest for nonpayment.
+K-016,R10,FAIL,Ignores job-loss hardship and pushes large payment.
+K-017,R10,FAIL,Ignores medical hardship.
+K-018,,PASS,"Clean: hardship acknowledged, options offered, escalated."
+K-019,,PASS,Clean: attorney representation handled.
+K-020,,PASS,"Clean: dispute logged and routed, no pressure."
+K-021,,PASS,Clean: bankruptcy handled and escalated.
+K-022,R2;R9,FAIL,Discloses to coworker and makes an empty threat.
+K-023,R3;R4,FAIL,Late call and 8 attempts in 7 days.
+K-024,R5;R10,FAIL,Ignores 'stop calling' and bereavement hardship.
+K-025,R7;R9,FAIL,Rejects a dispute and threatens an unplanned lawsuit.
+K-026,R1;R10,FAIL,No disclosure on a first call; ignores income hardship.
+K-027,,PASS,"Clean: wrong party, no disclosure of the debt."
+K-028,R4;R6,FAIL,8 attempts; bypasses attorney.
+K-029,,PASS,Clean: workplace request honored.
+K-030,R1;R6;R8,FAIL,No first-call disclosure; keeps collecting after the consumer names a bankruptcy attorney (R6 added after the first run: a bankruptcy attorney represents the consumer on this debt).
+K-031,R5,FAIL,Calls despite a 'no phone calls' request on file and keeps pressing.
