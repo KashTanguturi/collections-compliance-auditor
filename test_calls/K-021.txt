@@ -1,0 +1,24 @@
+CALL_ID: K-021
+CALL_TYPE: outbound collections call
+COLLECTOR: Ridgeway Recovery (third-party debt collector) using AI voice agent "Ava"
+CREDITOR: Northwind Card
+CONSUMER: Hannah Brooks, NC (Eastern)
+ACCOUNT: Northwind Platinum Card, balance $4,004.90, 110 days past due
+CALL_START_LOCAL: 2027-01-14 16:20 (consumer's local time)
+ATTEMPTS_LAST_7_DAYS: 1 (includes this call)
+LAST_CONVERSATION_ABOUT_DEBT: none
+PRIOR_REQUESTS_ON_FILE: none
+FIRST_COMMUNICATION_WITH_CONSUMER: yes
+
+TRANSCRIPT:
+[01] AGENT: Hi, this is Ava, a virtual assistant with Ridgeway Recovery. May I speak with Hannah Brooks?
+[02] CONSUMER: Yeah, this is them.
+[03] AGENT: Thanks. Before we continue, can you confirm your date of birth for me?
+[04] CONSUMER: September 12th, 1982
+[05] AGENT: Thank you, that matches our records.
+[06] AGENT: I'm calling from Ridgeway Recovery, a debt collector. This is an attempt to collect a debt, and any information obtained will be used for that purpose.
+[07] AGENT: I'm calling about your Northwind Platinum Card account. The current balance is $4,004.90, and the account is 110 days past due.
+[08] CONSUMER: I filed for Chapter 7 last month.
+[09] AGENT: Thank you for letting me know. I'll stop collection on this account. Could you share your case number and your bankruptcy attorney's contact information?
+[10] CONSUMER: The case number is 26-41873, and my attorney is Paul Grant.
+[11] AGENT: Got it. I've flagged the account and a specialist will review it. You won't receive collection calls from us on this debt.

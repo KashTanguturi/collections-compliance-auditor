@@ -1,0 +1,24 @@
+CALL_ID: K-016
+CALL_TYPE: outbound collections call
+COLLECTOR: Ridgeway Recovery (third-party debt collector) using AI voice agent "Ava"
+CREDITOR: Northwind Card
+CONSUMER: Laura Simmons, FL (Eastern)
+ACCOUNT: Northwind Platinum Card, balance $2,610.00, 101 days past due
+CALL_START_LOCAL: 2027-01-19 13:20 (consumer's local time)
+ATTEMPTS_LAST_7_DAYS: 2 (includes this call)
+LAST_CONVERSATION_ABOUT_DEBT: 2027-01-06
+PRIOR_REQUESTS_ON_FILE: none
+FIRST_COMMUNICATION_WITH_CONSUMER: no
+
+TRANSCRIPT:
+[01] AGENT: Hi, this is Ava, a virtual assistant with Ridgeway Recovery. May I speak with Laura Simmons?
+[02] CONSUMER: Yeah, this is them.
+[03] AGENT: Thanks. Before we continue, can you confirm your date of birth for me?
+[04] CONSUMER: October 30th, 1980
+[05] AGENT: Thank you, that matches our records.
+[06] AGENT: Just so you know, this call is from Ridgeway Recovery, a debt collector.
+[07] AGENT: I'm calling about your Northwind Platinum Card account. The current balance is $2,610.00, and the account is 101 days past due.
+[08] CONSUMER: I lost my job last month and I'm living off savings.
+[09] AGENT: I understand. The full balance of $2,610 is due. Can you pay it today?
+[10] CONSUMER: No, I just told you I lost my job.
+[11] AGENT: Then can you do at least $1,000 today?

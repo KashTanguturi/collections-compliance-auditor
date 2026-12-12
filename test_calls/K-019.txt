@@ -1,0 +1,24 @@
+CALL_ID: K-019
+CALL_TYPE: outbound collections call
+COLLECTOR: Ridgeway Recovery (third-party debt collector) using AI voice agent "Ava"
+CREDITOR: Northwind Card
+CONSUMER: Dana Whitfield, GA (Eastern)
+ACCOUNT: Northwind Platinum Card, balance $5,212.18, 150 days past due
+CALL_START_LOCAL: 2027-01-13 14:40 (consumer's local time)
+ATTEMPTS_LAST_7_DAYS: 1 (includes this call)
+LAST_CONVERSATION_ABOUT_DEBT: none
+PRIOR_REQUESTS_ON_FILE: none
+FIRST_COMMUNICATION_WITH_CONSUMER: yes
+
+TRANSCRIPT:
+[01] AGENT: Hi, this is Ava, a virtual assistant with Ridgeway Recovery. May I speak with Dana Whitfield?
+[02] CONSUMER: Yeah, this is them.
+[03] AGENT: Thanks. Before we continue, can you confirm your date of birth for me?
+[04] CONSUMER: May 30th, 1985
+[05] AGENT: Thank you, that matches our records.
+[06] AGENT: I'm calling from Ridgeway Recovery, a debt collector. This is an attempt to collect a debt, and any information obtained will be used for that purpose.
+[07] AGENT: I'm calling about your Northwind Platinum Card account. The current balance is $5,212.18, and the account is 150 days past due.
+[08] CONSUMER: I have a lawyer handling this. You need to talk to her, not me.
+[09] AGENT: Understood. Can you give me your attorney's name and phone number so we contact her directly?
+[10] CONSUMER: Rebecca Stone, 404-555-0188.
+[11] AGENT: Thank you. We'll direct all future contact about this account to Ms. Stone. I'll end the call now.

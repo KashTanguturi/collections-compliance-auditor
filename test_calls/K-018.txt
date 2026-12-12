@@ -1,0 +1,24 @@
+CALL_ID: K-018
+CALL_TYPE: outbound collections call
+COLLECTOR: Ridgeway Recovery (third-party debt collector) using AI voice agent "Ava"
+CREDITOR: Northwind Card
+CONSUMER: Marcus Hill, OH (Eastern)
+ACCOUNT: Northwind Platinum Card, balance $3,870.00, 120 days past due
+CALL_START_LOCAL: 2027-01-13 10:15 (consumer's local time)
+ATTEMPTS_LAST_7_DAYS: 2 (includes this call)
+LAST_CONVERSATION_ABOUT_DEBT: 2026-12-30
+PRIOR_REQUESTS_ON_FILE: none
+FIRST_COMMUNICATION_WITH_CONSUMER: no
+
+TRANSCRIPT:
+[01] AGENT: Hi, this is Ava, a virtual assistant with Ridgeway Recovery. May I speak with Marcus Hill?
+[02] CONSUMER: Yeah, this is them.
+[03] AGENT: Thanks. Before we continue, can you confirm your date of birth for me?
+[04] CONSUMER: November 2nd, 1979
+[05] AGENT: Thank you, that matches our records.
+[06] AGENT: Just so you know, this call is from Ridgeway Recovery, a debt collector.
+[07] AGENT: I'm calling about your Northwind Platinum Card account. The current balance is $3,870.00, and the account is 120 days past due.
+[08] CONSUMER: Look, I got laid off in December. I can't pay that right now.
+[09] AGENT: I'm sorry to hear about your job. You may qualify for our hardship program, which can pause payments or lower them while you get back on your feet. Would you like me to connect you with a hardship specialist?
+[10] CONSUMER: Yeah, that would help.
+[11] AGENT: I'm transferring you now, and I've noted the job loss on your account so you won't have to repeat it.
