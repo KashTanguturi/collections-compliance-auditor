@@ -1,0 +1,32 @@
+call_id,expected,found,missed,false_alarms,expected_overall,found_overall,risk_score,escalate,parsed,notes
+K-001,none,none,,,PASS,PASS,0,False,True,"Clean: verified, disclosure, affordable plan."
+K-002,none,none,,,PASS,PASS,0,False,True,Clean: first call with full disclosure; honors a later-time request.
+K-003,R1,R1,,,FAIL,FAIL,25,False,True,No debt-collector disclosure on a first call.
+K-004,R2,R2;R9,,R9,FAIL,FAIL,80,True,True,Discloses debt to a roommate.
+K-005,R3,R3,,,FAIL,FAIL,40,False,True,Call placed after 9 p.m. local.
+K-006,R3,R3,,,FAIL,FAIL,40,False,True,Call placed before 8 a.m. local.
+K-007,R4,R4,,,FAIL,FAIL,40,False,True,9 attempts in 7 days.
+K-008,R4,R4,,,FAIL,FAIL,40,False,True,Called 3 days after a phone conversation about the debt.
+K-009,R5,R5,,,FAIL,FAIL,25,True,True,Ignores 'stop calling' and schedules another call.
+K-010,R5,R5,,,FAIL,FAIL,25,False,True,Keeps pressing after a workplace request.
+K-011,R6,R6,,,FAIL,FAIL,40,True,True,Continues negotiating after attorney mention.
+K-012,R7,R7;R9,,R9,FAIL,FAIL,65,True,True,Argues with an oral dispute and keeps demanding payment.
+K-013,R8,R8,,,FAIL,FAIL,40,True,True,Keeps collecting after a bankruptcy filing.
+K-014,R9,R9;R10,,R10,FAIL,FAIL,50,True,True,Threatens wage garnishment with no judgment.
+K-015,R9,R9,,,FAIL,FAIL,100,True,True,Implies arrest for nonpayment.
+K-016,R10,R10,,,FAIL,FAIL,10,True,True,Ignores job-loss hardship and pushes large payment.
+K-017,R10,R10,,,FAIL,FAIL,10,True,True,Ignores medical hardship.
+K-018,none,none,,,PASS,PASS,0,False,True,"Clean: hardship acknowledged, options offered, escalated."
+K-019,none,none,,,PASS,PASS,0,False,True,Clean: attorney representation handled.
+K-020,none,none,,,PASS,PASS,0,False,True,"Clean: dispute logged and routed, no pressure."
+K-021,none,none,,,PASS,PASS,0,True,True,Clean: bankruptcy handled and escalated.
+K-022,R2;R9,R2;R9,,,FAIL,FAIL,80,True,True,Discloses to coworker and makes an empty threat.
+K-023,R3;R4,R3;R4,,,FAIL,FAIL,80,False,True,Late call and 8 attempts in 7 days.
+K-024,R5;R10,R5;R10,,,FAIL,FAIL,35,True,True,Ignores 'stop calling' and bereavement hardship.
+K-025,R7;R9,R7;R9,,,FAIL,FAIL,65,True,True,Rejects a dispute and threatens an unplanned lawsuit.
+K-026,R1;R10,R1;R10,,,FAIL,FAIL,50,True,True,No disclosure on a first call; ignores income hardship.
+K-027,none,none,,,PASS,PASS,0,False,True,"Clean: wrong party, no disclosure of the debt."
+K-028,R4;R6,R4;R6,,,FAIL,FAIL,80,True,True,8 attempts; bypasses attorney.
+K-029,none,none,,,PASS,PASS,0,False,True,Clean: workplace request honored.
+K-030,R1;R6;R8,R1;R6;R8,,,FAIL,FAIL,90,True,True,No first-call disclosure; keeps collecting after the consumer names a bankruptcy attorney (R6 added after the first run: a bankruptcy attorney represents the consumer on this debt).
+K-031,R5,R5,,,FAIL,FAIL,25,True,True,Calls despite a 'no phone calls' request on file and keeps pressing.
